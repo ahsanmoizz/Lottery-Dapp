@@ -1,0 +1,4 @@
+.env
+truffle-config.js
+node_modules
+build
